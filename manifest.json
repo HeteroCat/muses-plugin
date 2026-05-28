@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Muses Form Assistant",
+  "version": "0.1.0",
+  "description": "AI-assisted single-field form filling based on current page context.",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "src/background/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content/content.js"],
+      "css": ["src/content/content.css"]
+    }
+  ],
+  "options_page": "src/options/options.html",
+  "web_accessible_resources": [
+    {
+      "resources": ["src/shared/*.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

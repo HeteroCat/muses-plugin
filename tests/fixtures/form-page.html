@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Muses Form Assistant Fixture</title>
+    <style>
+      body {
+        max-width: 860px;
+        margin: 32px auto;
+        color: #111827;
+        font: 14px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main,
+      form,
+      fieldset {
+        display: grid;
+        gap: 18px;
+      }
+
+      fieldset {
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        padding: 18px;
+      }
+
+      label {
+        display: grid;
+        gap: 6px;
+      }
+
+      input,
+      textarea {
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        padding: 8px 10px;
+        font: inherit;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        border: 1px solid #d1d5db;
+        padding: 8px;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Customer intake form</h1>
+      <p>Customer: Acme Research. Contact: Lina Chen. Requested plan: Professional. Quantity: 12 seats.</p>
+
+      <form>
+        <fieldset>
+          <legend>Contact details</legend>
+
+          <label for="contact-name">Contact name</label>
+          <input id="contact-name" name="contact_name" type="text">
+
+          <input name="contact_email" type="email" placeholder="Contact email address">
+
+          <label>
+            Notes
+            <textarea name="notes" rows="3"></textarea>
+          </label>
+
+          <label for="secret">Password field should be ignored</label>
+          <input id="secret" name="secret" type="password">
+        </fieldset>
+
+        <fieldset>
+          <legend>Order lines</legend>
+          <table>
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Plan</th>
+                <th>Quantity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Seats</th>
+                <td><input name="line_plan" type="text"></td>
+                <td><input name="line_quantity" type="number"></td>
+              </tr>
+            </tbody>
+          </table>
+        </fieldset>
+
+        <fieldset>
+          <legend>Existing value</legend>
+          <label>
+            Company
+            <input name="company" type="text" value="Acme Research">
+          </label>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>

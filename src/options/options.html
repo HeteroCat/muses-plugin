@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Muses Form Assistant Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="options">
+      <h1>Muses Form Assistant</h1>
+      <form id="settings-form">
+        <label>
+          <span>API endpoint</span>
+          <input id="endpoint" name="endpoint" type="url" placeholder="https://api.openai.com/v1/chat/completions" autocomplete="off">
+        </label>
+
+        <label>
+          <span>Model</span>
+          <input id="model" name="model" type="text" placeholder="gpt-4.1-mini" autocomplete="off">
+        </label>
+
+        <label>
+          <span>API key</span>
+          <input id="apiKey" name="apiKey" type="password" placeholder="sk-..." autocomplete="off">
+        </label>
+
+        <div class="actions">
+          <button type="submit">Save</button>
+          <button id="clear" type="button">Clear</button>
+        </div>
+
+        <p id="status" class="status" role="status"></p>
+      </form>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -12,9 +12,13 @@ The first version focuses on a controlled single-field workflow:
 
 ## Current Status
 
-This repository is being initialized. The first design spec is available at:
+The first implementation is in progress. The design spec is available at:
 
 `docs/superpowers/specs/2026-05-28-ai-form-assistant-design.md`
+
+The implementation plan is available at:
+
+`docs/superpowers/plans/2026-05-28-ai-form-assistant.md`
 
 ## Development Goal
 
@@ -25,12 +29,32 @@ Build a Manifest V3 browser extension with:
 - An options page for endpoint, model, and API key configuration.
 - A local test page for manual extension testing.
 
+## Development
+
+Run automated tests:
+
+```bash
+npm test
+```
+
 ## Local Usage
 
-After implementation starts, load the extension in Chrome:
+Load the extension in Chrome:
 
 1. Open `chrome://extensions`.
 2. Enable Developer mode.
 3. Click "Load unpacked".
 4. Select this repository directory.
 
+Configure the AI endpoint:
+
+1. Open the extension details page.
+2. Click "Extension options".
+3. Enter an OpenAI-compatible chat completions endpoint, model, and API key.
+4. Save the settings.
+
+Manual test page:
+
+`tests/fixtures/form-page.html`
+
+Open the fixture page in Chrome, focus a supported input, and click `AI Fill`.
